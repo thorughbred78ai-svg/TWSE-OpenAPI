@@ -200,6 +200,17 @@ jobs:
 - [臺灣證券交易所 OpenAPI](https://openapi.twse.com.tw/)
 - [peaceiris/actions-gh-pages](https://github.com/peaceiris/actions-gh-pages)
 
+## AI Agent / Skill / MCP
+
+- **Skill**：[SKILL.md](SKILL.md) 提供 AI agent 建置、核對與解讀本儀表板的觸發情境、啟動方式、輸入輸出與安全守則。
+- **API**：本專案**不提供自有 HTTP API**，為 TWSE OpenAPI 消費端＋靜態網站產生器；上游端點、CLI、函式與產物格式盤點見 [docs/API.md](docs/API.md)。
+- **MCP**：**未內建 MCP server**；建議 tool 映射與 wrapper 範例（未隨專案發布／測試）見 [mcp/README.md](mcp/README.md)。資料為每日批次快照、非即時行情、非投資建議。
+
+- **Skill**: [SKILL.md](SKILL.md) describes when an AI agent should build, audit, or interpret this dashboard, how to run it, its inputs/outputs, and safety rules.
+- **API**: This project provides **no first-party HTTP API**; it consumes the TWSE OpenAPI and generates a static site. See [docs/API.md](docs/API.md) for upstream endpoints, CLI, functions, and output formats.
+- **MCP**: **No MCP server is built in**; see [mcp/README.md](mcp/README.md) for a suggested (not shipped/tested) tool mapping and wrapper example. Data is a daily snapshot — not real-time quotes and not investment advice.
+
+
 ## 授權 / License
 
 本專案採用 MIT License，詳見 [LICENSE](LICENSE)。創作者：HHHuang。
