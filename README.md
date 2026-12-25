@@ -199,3 +199,9 @@ jobs:
 
 - [臺灣證券交易所 OpenAPI](https://openapi.twse.com.tw/)
 - [peaceiris/actions-gh-pages](https://github.com/peaceiris/actions-gh-pages)
+
+## 授權 / License
+
+本專案採用 MIT License，詳見 [LICENSE](LICENSE)。創作者：HHHuang。
+
+This project is licensed under the MIT License. See [LICENSE](LICENSE). Creator: HHHuang.
