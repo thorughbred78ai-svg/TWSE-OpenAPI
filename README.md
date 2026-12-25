@@ -189,6 +189,13 @@ jobs:
 
 ---
 
+## Telegram 查詢與推播範例
+
+[`telegram/`](telegram/) 提供標準函式庫 Python Bot 範例：`/market`、`/stock`、`/value`、`/revenue`、`/dividend`、`/company` 指令查詢 TWSE 公開 OpenAPI 與個股日成交更新訂閱推播。token 只走環境變數、chat id 白名單，詳見 [telegram/README.md](telegram/README.md)。
+
+### Telegram query & push example
+
+[`telegram/`](telegram/) contains a standard-library Python bot example: `/market`, `/stock`, `/value`, `/revenue`, `/dividend`, `/company` queries against the public TWSE OpenAPI plus per-stock daily-trading update pushes. Token via environment only, chat-ID allow-list; see [telegram/README.md](telegram/README.md).
 ## 授權
 
 本專案程式碼採用 MIT License。資料來源與版權歸臺灣證券交易所所有。
