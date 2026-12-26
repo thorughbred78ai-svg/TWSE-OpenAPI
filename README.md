@@ -1,5 +1,7 @@
 # TWSE OpenAPI Dashboard — Taiwan stocks without a data vendor
 
+<a id="english"></a>
+
 > **Pain point:** Taiwan market data usually needs a paid terminal. This builds a stock and market-statistics dashboard from the free TWSE OpenAPI.
 
 [English](#english) | [繁體中文](#zh-tw)
