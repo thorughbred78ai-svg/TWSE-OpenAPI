@@ -1,3 +1,17 @@
+# TWSE OpenAPI Dashboard — Taiwan stocks without a data vendor
+
+> **Pain point:** Taiwan market data usually needs a paid terminal. This builds a stock and market-statistics dashboard from the free TWSE OpenAPI.
+
+[English](#english) | [繁體中文](#zh-tw)
+
+**One-line install:** `git clone https://github.com/thorughbred78ai-svg/TWSE-OpenAPI && cd TWSE-OpenAPI && python3 build.py`
+
+**Ecosystem:** [Taiwan GIS AI](https://github.com/thorughbred78ai-svg/taiwan-gis-ai) · [Gov Data MCP](https://github.com/thorughbred78ai-svg/taiwan-gov-data-mcp) · [Showcase](https://thorughbred78ai-svg.github.io/)
+
+---
+
+<a id="zh-tw"></a>
+
 # TWSE-OpenAPI
 
 # TWSE 上市個股及大盤統計資訊儀表板
