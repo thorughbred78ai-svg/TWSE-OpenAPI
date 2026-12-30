@@ -241,3 +241,10 @@ jobs:
 本專案採用 MIT License，詳見 [LICENSE](LICENSE)。創作者：HHHuang。
 
 This project is licensed under the MIT License. See [LICENSE](LICENSE). Creator: HHHuang.
+
+---
+
+## Offline behaviour / 離線行為
+
+- 繁體中文：本機服務與本機資料可離線使用，但前端 CDN 資源（函式庫/字型）需連網，離線時版面或部分前端功能可能降級；需查詢上游資料的功能在斷網時無法更新，不得把舊資料視為即時狀態。本套未提供 service worker 離線快取。
+- English: The local service and local data work offline, but front-end CDN assets (libraries/fonts) need connectivity, so layout or some front-end features may degrade offline; features that query upstream data cannot update while disconnected, and stale data must not be treated as live. No service-worker offline cache is provided.
