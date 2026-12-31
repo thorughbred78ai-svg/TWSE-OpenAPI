@@ -1,4 +1,4 @@
-# TWSE OpenAPI Dashboard — Taiwan stocks without a data vendor
+# Taiwan TWSE OpenAPI Dashboard — Taiwan stocks without a data vendor
 
 <a id="english"></a>
 
