@@ -248,3 +248,15 @@ This project is licensed under the MIT License. See [LICENSE](LICENSE). Creator:
 
 - 繁體中文：本機服務與本機資料可離線使用，但前端 CDN 資源（函式庫/字型）需連網，離線時版面或部分前端功能可能降級；需查詢上游資料的功能在斷網時無法更新，不得把舊資料視為即時狀態。本套未提供 service worker 離線快取。
 - English: The local service and local data work offline, but front-end CDN assets (libraries/fonts) need connectivity, so layout or some front-end features may degrade offline; features that query upstream data cannot update while disconnected, and stale data must not be treated as live. No service-worker offline cache is provided.
+
+## Batch C flagship parity / 旗艦比照改版 (2026-12-31, unreleased / 未發布)
+
+- 日夜主題 Primer+Linear（build.py 模板附加 CSS/JS，不改儀表板邏輯），
+  localStorage `hhhuang-theme`，預設跟隨系統。
+- 六語 UI 部分翻譯（AI 卡/主要文案）；README ja/ko/fr/de 摘要存根。
+- 本套為靜態 Pages 站，無本機 AI 端點：AI 卡明示 cannot_judge，
+  啟停無服務可閘門，不假造。證據類別見 docs/FLAGSHIP-PARITY.md；
+  PMTiles 非 GIS 圖磚服務，明示 cannot_judge。
+- 離線：已建置靜態頁可離線開啟，但 TWSE 資料需連網更新，過期資料
+  不得視為即時結論（cannot_judge ≠ 安全）。
+- MIT · HHHuang。無密鑰、無個資。
