@@ -263,3 +263,6 @@ This project is licensed under the MIT License. See [LICENSE](LICENSE). Creator:
 - 離線：已建置靜態頁可離線開啟，但 TWSE 資料需連網更新，過期資料
   不得視為即時結論（cannot_judge ≠ 安全）。
 - MIT · HHHuang。無密鑰、無個資。
+
+
+Dual-licensed under MIT OR Apache-2.0; see `LICENSE` and `LICENSE-APACHE`. 本專案採 MIT OR Apache-2.0 雙授權。
