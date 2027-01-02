@@ -1,5 +1,8 @@
 # Taiwan TWSE OpenAPI Dashboard — Taiwan stocks without a data vendor
 
+> **Maintenance status: frozen / 維護狀態：凍結。** No new features; security/dependency fixes only. For active development see [taiwan-gov-data-mcp](https://github.com/thorughbred78ai-svg/taiwan-gov-data-mcp) (Taiwan government open data MCP). 本專案已凍結新功能，僅修安全與依賴問題；現役開發請見 [taiwan-gov-data-mcp](https://github.com/thorughbred78ai-svg/taiwan-gov-data-mcp)。
+
+
 <a id="english"></a>
 
 > **Pain point:** Taiwan market data usually needs a paid terminal. This builds a stock and market-statistics dashboard from the free TWSE OpenAPI.
